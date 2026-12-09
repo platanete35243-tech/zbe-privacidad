@@ -1,0 +1,4285 @@
+{
+ "version": 1,
+ "version": 2026120901,
+ "actualizado": "2026-12-09",
+ "multaGeneral": "200 € (100 € con pronto pago en 20 días). Infracción grave, no quita puntos.",
+ "ciudades": [
+  {
+   "id": "madrid",
+   "nombre": "Madrid",
+   "provincia": "Madrid",
+   "estado": "sancionando",
+   "multasDesde": "2021-09-22",
+   "zona": "Todo el término municipal. Además hay dos zonas más estrictas: Distrito Centro y Plaza Elíptica.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "c": "En Distrito Centro, B y C solo pueden entrar para aparcar en un parking público o si son de residentes.",
+    "b": "En Distrito Centro, B y C solo pueden entrar para aparcar en un parking público o si son de residentes.",
+    "none": "Prohibido salvo coches domiciliados en Madrid (ver abajo)."
+   },
+   "residentes": {
+    "tipo": "municipio",
+    "texto": "Desde el 7/4/2026 los coches sin etiqueta domiciliados en Madrid en la DGT y que pagan aquí el IVTM desde el 1/1/2022 pueden circular de forma temporal. No vale para Distrito Centro ni Plaza Elíptica, y se acaba si se superan los límites de NO2."
+   },
+   "excepciones": [
+    "Vehículos históricos",
+    "Titulares de tarjeta PMR registrados",
+    "Permisos especiales (tratamiento hospitalario, coche nuevo pendiente de entrega…)",
+    "En Distrito Centro: acceso para aparcar en parking público"
+   ],
+   "multa": "200 € (100 € con pronto pago). Reincidencia: hasta más.",
+   "proximos": [
+    "Si se superan los límites de NO2, acaba el permiso temporal de los domiciliados sin etiqueta (6 meses después de publicarse en el BOCM)."
+   ],
+   "web": "https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/",
+   "confianza": "alta"
+  },
+  {
+   "id": "barcelona",
+   "nombre": "Barcelona (ZBE Rondes)",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": "2020-09-15",
+   "zona": "Casi toda la ciudad (excepto Zona Franca industrial, Vallvidrera, Tibidabo, Les Planes y el puerto) y municipios vecinos del área de las Rondas: L'Hospitalet, Sant Adrià, Esplugues y parte de Cornellà.",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "eco": "En episodios de contaminación pueden aplicarse restricciones adicionales."
+   },
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No hay exención por empadronamiento. Las personas con ingresos bajos pueden pedir un permiso anual."
+   },
+   "excepciones": [
+    "Personas con movilidad reducida",
+    "Servicios esenciales y de emergencia",
+    "Rentas bajas (menos de 2 veces el IPREM)",
+    "Pase diario: hasta 24 días al año, registrando el vehículo antes",
+    "Matrícula extranjera: inscripción en el registro metropolitano"
+   ],
+   "multa": "200 €, o 260 € durante un episodio de contaminación. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.barcelona.cat/",
+   "confianza": "alta"
+  },
+  {
+   "id": "sevilla",
+   "nombre": "Sevilla",
+   "provincia": "Sevilla",
+   "estado": "sancionando",
+   "multasDesde": "2024-07-01",
+   "zona": "Solo la Isla de la Cartuja (Cartuja Norte y Cartuja Sur). El Casco Antiguo no está incluido.",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "19:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Estar empadronado en Sevilla no da permiso. Solo los vecinos que viven dentro de la zona y quienes tienen garaje allí, registrándose antes en el Distrito Triana."
+   },
+   "excepciones": [
+    "Motos, vehículos de más de 8 plazas y camiones medianos",
+    "Emergencias",
+    "Vehículos que van a un aparcamiento público",
+    "Personas con movilidad reducida, vecinos, garajes y empresas de la zona (con registro previo)"
+   ],
+   "multa": "200 € (100 € si se paga en 20 días). No quita puntos.",
+   "proximos": [
+    "Adaptación a la norma estatal, sin fecha oficial."
+   ],
+   "web": "https://www.sevilla.org/",
+   "confianza": "alta"
+  },
+  {
+   "id": "zaragoza",
+   "nombre": "Zaragoza",
+   "provincia": "Zaragoza",
+   "estado": "sancionando",
+   "multasDesde": "2025-12-12",
+   "zona": "Fase 1: Casco Histórico (Paseo Echegaray y Caballero, San Vicente de Paúl, Coso, Plaza de España, Conde Aranda, Mayoral, Plaza Santo Domingo, Ramón Celma). Las calles del borde se pueden circular.",
+   "horario": {
+    "dias": "lv",
+    "desde": "08:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "none": "Solo con autorización registrada. Un coche sin etiqueta puede pedir hasta 8 accesos al mes."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los residentes dentro de la zona (y quien tiene garaje o local allí) pueden entrar sin etiqueta si registran el coche en el Ayuntamiento. La autorización dura un año y se renueva."
+   },
+   "excepciones": [
+    "Movilidad reducida, emergencias y servicios esenciales",
+    "Taxis adaptados y coches históricos",
+    "Pacientes en tratamiento médico",
+    "Clientes de hoteles y parkings conectados",
+    "Hasta 8 accesos al mes para coches sin etiqueta",
+    "Si entras por error, tienes 15 minutos para salir sin multa"
+   ],
+   "multa": "200 € (100 € en 20 días). No llevar la pegatina es falta leve.",
+   "proximos": [
+    "1/1/2030: la zona se amplía al Centro (ZBE 2), con el mismo horario."
+   ],
+   "web": "https://www.zaragoza.es/sede/servicio/tramite/42155/pregunta-frecuente",
+   "confianza": "alta"
+  },
+  {
+   "id": "bilbao",
+   "nombre": "Bilbao",
+   "provincia": "Bizkaia",
+   "estado": "sancionando",
+   "multasDesde": "2024-09-15",
+   "zona": "Unos 2 km² en Abando, entre la ría y las calles Sabino Arana, Av. del Ferrocarril, Autonomía, San Francisco y Bailén.",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "cond",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "b": "La B solo entra si va a un parking autorizado (hasta el 31/12/2029) o con permiso de empadronado."
+   },
+   "residentes": {
+    "tipo": "municipio",
+    "texto": "Empadronados en Bilbao antes del 15/6/2024: entran con cualquier coche. Empadronados después: permiso temporal con etiqueta B hasta el 31/12/2029."
+   },
+   "excepciones": [
+    "Movilidad reducida, emergencias, históricos y ciclomotores",
+    "Permisos temporales: comercios, garajes, taxis, hoteles, talleres, consultas médicas",
+    "Invitados de vecinos: 6 al mes por vivienda (16 si vive alguien mayor de 70)"
+   ],
+   "multa": "200 € (100 € con pronto pago). No quita puntos.",
+   "proximos": [
+    "1/1/2030: solo podrán entrar CERO, ECO, C y exentos."
+   ],
+   "web": "https://www.bilbao.eus/zbe/",
+   "confianza": "alta",
+   "zonaAprox": [
+    [
+     43.27,
+     -2.945
+    ],
+    [
+     43.268,
+     -2.925
+    ],
+    [
+     43.258,
+     -2.923
+    ],
+    [
+     43.26,
+     -2.945
+    ]
+   ]
+  },
+  {
+   "id": "palma",
+   "nombre": "Palma",
+   "provincia": "Illes Balears",
+   "estado": "sancionando",
+   "multasDesde": "2025-07-01",
+   "zona": "Centro histórico, dentro de las avenidas y el Paseo Marítimo (Centre Ciutat).",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "b": "Previsto: la etiqueta B deja de poder entrar el 1/1/2027."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados dentro de la ZBE pueden entrar y aparcar sin etiqueta si el coche está a su nombre. El resto de Palma no tiene trato especial."
+   },
+   "excepciones": [
+    "Movilidad reducida, emergencias y transporte público",
+    "Reparto, comercios, hoteles y talleres",
+    "Vehículos históricos",
+    "Centros sanitarios y parkings públicos por rutas marcadas",
+    "Hasta 10 accesos al año para acompañar a personas dependientes",
+    "Matrícula extranjera: registro 5 días antes"
+   ],
+   "multa": "200 €. No quita puntos.",
+   "proximos": [
+    "1/1/2027: la etiqueta B ya no podrá entrar (fecha prevista).",
+    "2030: solo ECO y CERO."
+   ],
+   "web": "https://www.mobipalma.mobi/",
+   "confianza": "alta",
+   "zonaAprox": [
+    [
+     39.576,
+     2.644
+    ],
+    [
+     39.576,
+     2.658
+    ],
+    [
+     39.566,
+     2.656
+    ],
+    [
+     39.566,
+     2.642
+    ]
+   ]
+  },
+  {
+   "id": "donostia",
+   "nombre": "San Sebastián / Donostia",
+   "provincia": "Gipuzkoa",
+   "estado": "sancionando",
+   "multasDesde": "2025-01-01",
+   "zona": "Unos 1,2 km² en el centro: Parte Vieja, Ensanche, Urgull y San Bartolomé, hasta Autonomía y plaza del Centenario. Gros queda fuera.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Si vives dentro de la zona y tu domicilio consta en la DGT, puedes entrar con cualquier coche sin permiso."
+   },
+   "excepciones": [
+    "Taxis, VTC y coches históricos",
+    "Con permiso previo: movilidad reducida, garajes, servicios esenciales, autoescuelas y accesos puntuales",
+    "Acceso urgente: se puede pedir hasta 48 horas después"
+   ],
+   "multa": "200 €. Si repites en menos de un año, +30 %.",
+   "proximos": [
+    "2028 (segunda fase): la etiqueta B deja de poder entrar."
+   ],
+   "web": "https://www.donostia.eus/",
+   "confianza": "media",
+   "zonaAprox": [
+    [
+     43.325,
+     -1.99
+    ],
+    [
+     43.326,
+     -1.98
+    ],
+    [
+     43.317,
+     -1.978
+    ],
+    [
+     43.315,
+     -1.989
+    ]
+   ]
+  },
+  {
+   "id": "vitoria",
+   "nombre": "Vitoria-Gasteiz",
+   "provincia": "Álava",
+   "estado": "sancionando",
+   "multasDesde": "2025-12-15",
+   "zona": "Unos 0,64 km² en el centro (Casco Medieval y parte del Ensanche).",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados dentro de la zona pueden entrar sin etiqueta, de forma temporal (hay fuentes que dan como fin el 15/9/2026 y otras el 15/9/2027). Confírmalo con el Ayuntamiento."
+   },
+   "excepciones": [
+    "Movilidad reducida o enfermedad grave",
+    "Emergencias y servicios públicos",
+    "Vehículos históricos",
+    "Ingresos bajos y profesionales cerca de jubilarse"
+   ],
+   "multa": "200 € (100 € con pronto pago). Reincidencia: +30 %.",
+   "proximos": [
+    "15/9/2027: la zona crece a 0,82 km².",
+    "1/1/2030: la etiqueta B tampoco podrá entrar."
+   ],
+   "web": "https://www.vitoria-gasteiz.org/",
+   "confianza": "media",
+   "zonaAprox": [
+    [
+     42.851,
+     -2.675
+    ],
+    [
+     42.85,
+     -2.668
+    ],
+    [
+     42.844,
+     -2.669
+    ],
+    [
+     42.845,
+     -2.676
+    ]
+   ]
+  },
+  {
+   "id": "pamplona",
+   "nombre": "Pamplona / Iruña",
+   "provincia": "Navarra",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Todo el Casco Antiguo. Además es zona de acceso controlado: aunque tengas etiqueta, necesitas un motivo autorizado.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "cero": "El Casco Antiguo es zona de acceso controlado: cualquier coche necesita un motivo autorizado.",
+    "eco": "El Casco Antiguo es zona de acceso controlado: cualquier coche necesita un motivo autorizado.",
+    "c": "El Casco Antiguo es zona de acceso controlado: cualquier coche necesita un motivo autorizado.",
+    "b": "El Casco Antiguo es zona de acceso controlado: cualquier coche necesita un motivo autorizado."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los residentes del Casco Antiguo (Sector 1) y del paseo de Sarasate pueden entrar sin etiqueta."
+   },
+   "excepciones": [
+    "Sin necesidad de etiqueta: PMR, garajes, comercios y hoteles, carga y descarga, obras, emergencias",
+    "Con etiqueta: reparto, comida a domicilio, clientes de hotel sin parking, accesos de 30 minutos"
+   ],
+   "multa": "200 € (100 € con pronto pago). No quita puntos.",
+   "proximos": [],
+   "web": "https://sedeelectronica.pamplona.es/",
+   "confianza": "media",
+   "zonaAprox": [
+    [
+     42.82,
+     -1.648
+    ],
+    [
+     42.82,
+     -1.64
+    ],
+    [
+     42.814,
+     -1.64
+    ],
+    [
+     42.815,
+     -1.648
+    ]
+   ]
+  },
+  {
+   "id": "oviedo",
+   "nombre": "Oviedo",
+   "provincia": "Asturias",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Anillo interior: desde El Antiguo hasta La Escandalera y el Campo San Francisco.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "municipio",
+    "texto": "Los empadronados en Oviedo entran sin trámite (el Ayuntamiento los registra con datos de la DGT). Si el coche no está a tu nombre (renting, empresa) necesitas autorización."
+   },
+   "excepciones": [
+    "Movilidad reducida, emergencias e históricos",
+    "Clientes de parkings públicos (llegando en 15 minutos)",
+    "Garajes, hoteles, negocios, obras y talleres",
+    "Transporte de personas dependientes",
+    "Se piden en la plataforma municipal o la app ZBE Oviedo"
+   ],
+   "multa": "200 € (100 € en 20 días). No quita puntos.",
+   "proximos": [
+    "1/1/2028: la restricción a coches sin etiqueta se amplía al anillo exterior (entre Ronda Sur y Ronda Norte)."
+   ],
+   "web": "https://www.oviedo.es/zbe",
+   "confianza": "media",
+   "zonaAprox": [
+    [
+     43.365,
+     -5.852
+    ],
+    [
+     43.365,
+     -5.84
+    ],
+    [
+     43.358,
+     -5.84
+    ],
+    [
+     43.359,
+     -5.852
+    ]
+   ]
+  },
+  {
+   "id": "granada",
+   "nombre": "Granada",
+   "provincia": "Granada",
+   "estado": "sancionando",
+   "multasDesde": "2025-10-01",
+   "zona": "Casi toda la ciudad (unos 23,5 km² dentro de la circunvalación), incluidos Centro, Realejo y Albaicín.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "none": "Visitantes sin etiqueta: solo pueden aparcar en un parking público adherido (estancia de más de una hora), no en la calle."
+   },
+   "residentes": {
+    "tipo": "municipio",
+    "texto": "Los coches con domicilio fiscal en Granada (pagan aquí el impuesto) pueden entrar sin etiqueta y sin pedir permiso."
+   },
+   "excepciones": [
+    "Parking público adherido (más de 1 hora)",
+    "Permisos: ingresos bajos que trabajan en la ciudad, mayores de 67, garaje en la zona, juicio, centro de salud, farmacia o taller",
+    "Exentos: emergencias, transporte público, taxis, VTC y PMR"
+   ],
+   "multa": "Infracción grave (importe general 200 €). No quita puntos.",
+   "proximos": [],
+   "web": "https://www.granada.org/",
+   "confianza": "media"
+  },
+  {
+   "id": "coruna",
+   "nombre": "A Coruña",
+   "provincia": "A Coruña",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "ZBE Centro: Ciudad Vieja, avenida de la Marina, paseo del Parrote y parte de la Pescadería.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "cero": "Acceso para autorizados, plazas reservadas y carga y descarga (CERO/ECO: 5:00 a 12:00).",
+    "eco": "Acceso para autorizados, plazas reservadas y carga y descarga (CERO/ECO: 5:00 a 12:00).",
+    "c": "Acceso para autorizados, plazas reservadas y carga y descarga (6:00 a 11:00).",
+    "b": "Acceso para autorizados, plazas reservadas y carga y descarga (6:00 a 11:00)."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los vecinos de la zona pueden entrar como vehículos autorizados."
+   },
+   "excepciones": [
+    "Transporte público y taxis",
+    "Vehículos autorizados y plazas reservadas",
+    "Carga y descarga en horario"
+   ],
+   "multa": "Infracción grave (importe general 200 €). No quita puntos.",
+   "proximos": [
+    "Hay ampliaciones en estudio, sin fecha."
+   ],
+   "web": "https://www.coruna.gal/mobilidade",
+   "confianza": "baja",
+   "zonaAprox": [
+    [
+     43.372,
+     -8.398
+    ],
+    [
+     43.372,
+     -8.39
+    ],
+    [
+     43.366,
+     -8.391
+    ],
+    [
+     43.367,
+     -8.399
+    ]
+   ]
+  },
+  {
+   "id": "cordoba",
+   "nombre": "Córdoba",
+   "provincia": "Córdoba",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Pendiente de confirmar. Consulta el plano en la web del Ayuntamiento.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "c": "Depende de la zona, el horario o el empadronamiento.",
+    "b": "Depende de la zona, el horario o el empadronamiento.",
+    "none": "Depende de la zona, el horario o el empadronamiento."
+   },
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de confirmar."
+   },
+   "excepciones": [
+    "Recogidas en el Anexo II de la ordenanza"
+   ],
+   "multa": "200 € (100 € con pronto pago), según BOP nº 19 de 29/1/2026.",
+   "proximos": [],
+   "web": "https://www.cordoba.es/",
+   "confianza": "baja"
+  },
+  {
+   "id": "malaga",
+   "nombre": "Málaga",
+   "provincia": "Málaga",
+   "estado": "revision",
+   "multasDesde": "2025-11-30",
+   "zona": "Centro y alrededores, unas 404 hectáreas entre el Paseo Marítimo Antonio Machado y el Pablo Ruiz Picasso.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {
+    "b": "La ampliación a la etiqueta B prevista para el 30/11/2026 está en el aire."
+   },
+   "residentes": {
+    "tipo": "municipio",
+    "texto": "Los coches sin etiqueta solo entran si pagaban el impuesto de circulación en Málaga antes del 30/11/2024 y no han cambiado de titular."
+   },
+   "excepciones": [
+    "Autobuses, taxis, VTC, históricos y camiones",
+    "Furgonetas (de momento)",
+    "Servicios de emergencia y municipales"
+   ],
+   "multa": "200 € (100 € en 20 días). No quita puntos.",
+   "proximos": [
+    "Según la prensa, el TSJA anuló en mayo de 2026 parte de la ordenanza y el Ayuntamiento dejó de multar el 14/10/2026 mientras prepara un texto nuevo."
+   ],
+   "web": "https://movilidad.malaga.eu/es/servicios/zona-bajas-emisiones/",
+   "confianza": "baja"
+  },
+  {
+   "id": "valencia",
+   "nombre": "Valencia",
+   "provincia": "Valencia",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Prevista una zona de 27,8 km² (casi toda la ciudad). La ordenanza aún no está aprobada definitivamente.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía. Ciutat Vella Nord tiene su propia zona de acceso restringido (APR)."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [
+    "Sin fecha anunciada para la entrada en vigor."
+   ],
+   "web": "https://www.valencia.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "hospitalet",
+   "nombre": "L'Hospitalet de Llobregat",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Parte de la ZBE Rondes de Barcelona dentro del municipio. Las rondas son libres, pero no se puede salir de ellas hacia la zona sin permiso.",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No hay exención por empadronamiento. Las familias con ingresos bajos pueden pedir una autorización."
+   },
+   "excepciones": [
+    "Movilidad reducida y servicios esenciales",
+    "Hasta 24 días al año con permiso de un día (registro previo en zbe.cat)",
+    "Rentas bajas y profesionales cerca de la jubilación",
+    "Hay que registrar el vehículo en el registro metropolitano"
+   ],
+   "multa": "200 €; +30 % si se repite en un año. No quita puntos.",
+   "proximos": [
+    "1/1/2028: turismos y motos con etiqueta B dejan de poder entrar."
+   ],
+   "web": "https://seuelectronica.l-h.cat/",
+   "confianza": "media"
+  },
+  {
+   "id": "terrassa",
+   "nombre": "Terrassa",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": "2025-12-01",
+   "zona": "Centro de la ciudad (Passeig del 22 de Juliol, Vallparadís, ctra. de Montcada, ctra. de Martorell, av. Àngel Sallent). Las calles del borde se pueden circular.",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "none": "Sin etiqueta solo con permiso (vecinos de la zona, 24 días al año u otras excepciones)."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los vecinos empadronados en la zona que ya tenían allí su coche sin etiqueta pueden entrar sin permiso (lo pierden si se mudan)."
+   },
+   "excepciones": [
+    "Hasta 24 días al año con permiso de un día",
+    "Movilidad reducida, emergencias, traslado de enfermos",
+    "Rentas bajas y trabajadores a menos de 5 años de jubilarse",
+    "Registro previo en zbe.cat"
+   ],
+   "multa": "200 € (100 € en 20 días). No quita puntos.",
+   "proximos": [
+    "Ampliación hacia la avinguda de Barcelona, sin fecha."
+   ],
+   "web": "https://www.terrassa.cat/zbe",
+   "confianza": "media"
+  },
+  {
+   "id": "sabadell",
+   "nombre": "Sabadell",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": "2025-12-01",
+   "zona": "Barrio Centro (plaça de Catalunya, ronda de Zamenhof, ronda de Ponent...).",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "none": "Sin etiqueta solo con permiso (vecinos de la zona, 24 días al año u otras excepciones)."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados en la zona a 19/12/2024 con coche sin etiqueta entran sin trámites."
+   },
+   "excepciones": [
+    "Hasta 24 días laborables al año para coches sin etiqueta",
+    "Movilidad reducida, motivos médicos, bajos ingresos, cercanía a la jubilación",
+    "Plaza de aparcamiento en la zona",
+    "Trámites en zbe.cat"
+   ],
+   "multa": "200 € (100 € en 20 días).",
+   "proximos": [
+    "2028: ampliación a Creu Alta.",
+    "2032: resto de la ciudad."
+   ],
+   "web": "https://web.sabadell.cat/zbe",
+   "confianza": "media"
+  },
+  {
+   "id": "santcugat",
+   "nombre": "Sant Cugat del Vallès",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Zona de bajas emisiones del municipio (ver mapa).",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta en el Ayuntamiento si hay permisos para vecinos."
+   },
+   "excepciones": [
+    "Movilidad reducida y servicios esenciales",
+    "Hasta 24 días al año con permiso de un día (registro previo en zbe.cat)",
+    "Rentas bajas y profesionales cerca de la jubilación",
+    "Hay que registrar el vehículo en el registro metropolitano"
+   ],
+   "multa": "200 €. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.santcugat.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "santboi",
+   "nombre": "Sant Boi de Llobregat",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Zona de bajas emisiones del municipio (ver mapa).",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta en el Ayuntamiento si hay permisos para vecinos."
+   },
+   "excepciones": [
+    "Movilidad reducida y servicios esenciales",
+    "Hasta 24 días al año con permiso de un día (registro previo en zbe.cat)",
+    "Rentas bajas y profesionales cerca de la jubilación",
+    "Hay que registrar el vehículo en el registro metropolitano"
+   ],
+   "multa": "200 €. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.santboi.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "viladecans",
+   "nombre": "Viladecans",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Zona de bajas emisiones del municipio (ver mapa).",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta en el Ayuntamiento si hay permisos para vecinos."
+   },
+   "excepciones": [
+    "Movilidad reducida y servicios esenciales",
+    "Hasta 24 días al año con permiso de un día (registro previo en zbe.cat)",
+    "Rentas bajas y profesionales cerca de la jubilación",
+    "Hay que registrar el vehículo en el registro metropolitano"
+   ],
+   "multa": "200 €. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.viladecans.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "elprat",
+   "nombre": "El Prat de Llobregat",
+   "provincia": "Barcelona",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "Zona de bajas emisiones del municipio (ver mapa).",
+   "horario": {
+    "dias": "lv",
+    "desde": "07:00",
+    "hasta": "20:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta en el Ayuntamiento si hay permisos para vecinos."
+   },
+   "excepciones": [
+    "Movilidad reducida y servicios esenciales",
+    "Hasta 24 días al año con permiso de un día (registro previo en zbe.cat)",
+    "Rentas bajas y profesionales cerca de la jubilación",
+    "Hay que registrar el vehículo en el registro metropolitano"
+   ],
+   "multa": "200 €. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.elprat.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "badalona",
+   "nombre": "Badalona",
+   "provincia": "Barcelona",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "La delimitación está suspendida desde enero de 2024 hasta tener el proyecto que exige la ley. Hoy no hay restricciones.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [],
+   "web": "https://badalona.cat/",
+   "confianza": "media"
+  },
+  {
+   "id": "alicante",
+   "nombre": "Alicante",
+   "provincia": "Alicante",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Solo el Anillo I (Casco Antiguo). Los anillos II y III son libres.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "cero": "El Casco Antiguo es de acceso restringido: hace falta ser residente o tener un motivo autorizado.",
+    "eco": "El Casco Antiguo es de acceso restringido: hace falta ser residente o tener un motivo autorizado.",
+    "c": "El Casco Antiguo es de acceso restringido: hace falta ser residente o tener un motivo autorizado.",
+    "b": "El Casco Antiguo es de acceso restringido: hace falta ser residente o tener un motivo autorizado.",
+    "none": "El Casco Antiguo es de acceso restringido: hace falta ser residente o tener un motivo autorizado."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Residentes y dueños de vivienda o garaje en la zona pueden entrar. Un residente puede invitar a coches sin etiqueta hasta 10 días al mes."
+   },
+   "excepciones": [
+    "Clientes de hoteles y parkings públicos",
+    "Colegios (hasta tres matrículas por alumno)",
+    "Tarjeta de discapacidad, emergencias y servicios públicos"
+   ],
+   "multa": "Hasta 200 € tras el periodo de avisos; +30 % si se repite.",
+   "proximos": [],
+   "web": "https://www.alicante.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "murcia",
+   "nombre": "Murcia",
+   "provincia": "Murcia",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Todavía no hay zona aprobada.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [],
+   "web": "https://www.murcia.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "valladolid",
+   "nombre": "Valladolid",
+   "provincia": "Valladolid",
+   "estado": "revision",
+   "multasDesde": null,
+   "zona": "El centro: Plaza de Zorrilla, María de Molina, Isabel la Católica, San Quirce, San Pablo, Plaza de España, Miguel Íscar...",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados en la zona (y residentes con tarjeta ORA de las zonas 1, 2, 7 y 8) pueden entrar sin etiqueta."
+   },
+   "excepciones": [
+    "Taxis, transporte público, carga y descarga",
+    "Movilidad reducida",
+    "Acceso puntual a hospitales y colegios"
+   ],
+   "multa": "Pendiente de confirmar.",
+   "proximos": [
+    "El TSJ anuló la ordenanza; el Ayuntamiento recurre y prepara una nueva.",
+    "La ordenanza preveía que la B dejara de entrar el 1/1/2028."
+   ],
+   "web": "https://www.valladolid.es/",
+   "confianza": "baja"
+  },
+  {
+   "id": "vigo",
+   "nombre": "Vigo",
+   "provincia": "Pontevedra",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Cuatro zonas: Centro, Plaza de Portugal, Bouzas y O Calvario.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "no"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados dentro de las zonas pueden entrar con cualquier etiqueta, con declaración responsable en la sede electrónica."
+   },
+   "excepciones": [
+    "Movilidad reducida y emergencias",
+    "Motos y ciclomotores (7:00 a 22:00)",
+    "Vehículos históricos",
+    "Taxis y VTC con autorización"
+   ],
+   "multa": "200 € (100 € con pronto pago) cuando empiecen las multas.",
+   "proximos": [
+    "Multas para coches sin etiqueta hacia septiembre de 2027.",
+    "Fase 2: la B no podrá entrar. Fase 3: la C tampoco."
+   ],
+   "web": "https://zbe.vigo.org/",
+   "confianza": "media"
+  },
+  {
+   "id": "gijon",
+   "nombre": "Gijón",
+   "provincia": "Asturias",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Prevista en el barrio de La Calzada; la ordenanza está en tramitación.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [],
+   "web": "https://www.gijon.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "elche",
+   "nombre": "Elche",
+   "provincia": "Alicante",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "En vigor desde el 31/12/2025 pero sin restricciones generales para coches particulares hasta 2030 (solo en episodios de contaminación).",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa a particulares.",
+   "proximos": [
+    "Las siguientes fases se revisarán antes de activarse."
+   ],
+   "web": "https://www.elche.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "cartagena",
+   "nombre": "Cartagena",
+   "provincia": "Murcia",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Casco Histórico y Ensanche. Aprobada, pero hoy no hay restricciones por etiqueta.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Los residentes pueden registrarse, aunque hoy no hace falta."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [],
+   "web": "https://www.cartagena.es/",
+   "confianza": "baja"
+  },
+  {
+   "id": "jerez",
+   "nombre": "Jerez de la Frontera",
+   "provincia": "Cádiz",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Zona 1 (centro: Larga, Lancería, plaza del Arenal, plaza Monti, plaza de la Asunción...). La Zona 2 solo con alta contaminación.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "cero": "En la Zona 1 hace falta estar registrado (residentes, garajes, hoteles...), sea cual sea la etiqueta.",
+    "eco": "En la Zona 1 hace falta estar registrado (residentes, garajes, hoteles...), sea cual sea la etiqueta.",
+    "c": "En la Zona 1 hace falta estar registrado (residentes, garajes, hoteles...), sea cual sea la etiqueta.",
+    "b": "En la Zona 1 hace falta estar registrado (residentes, garajes, hoteles...), sea cual sea la etiqueta.",
+    "none": "En la Zona 1 hace falta estar registrado (residentes, garajes, hoteles...), sea cual sea la etiqueta."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Residentes, empresas y servicios de la Zona 1 deben registrarse en zbe.jerez.es. Los que tienen permiso ORA ya están inscritos."
+   },
+   "excepciones": [
+    "Ir a un parking público no requiere permiso",
+    "Emergencias, transporte público, taxis",
+    "Movilidad reducida, garajes y hoteles (con registro)"
+   ],
+   "multa": "Hasta 200 €. No quita puntos.",
+   "proximos": [],
+   "web": "https://www.jerez.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "mostoles",
+   "nombre": "Móstoles",
+   "provincia": "Madrid",
+   "estado": "sancionando",
+   "multasDesde": null,
+   "zona": "El centro, dentro de calle del Cristo, Juan XXIII, Reyes Católicos, Independencia, Ricardo Medem y Andrés Torrejón.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados en la zona y sus invitados pueden entrar con cualquier coche."
+   },
+   "excepciones": [
+    "Movilidad reducida, emergencias y servicios públicos",
+    "Con etiqueta: taxis, profesionales, autoescuelas, talleres y garajes de la zona"
+   ],
+   "multa": "Infracción grave (importe general 200 €). No quita puntos.",
+   "proximos": [],
+   "web": "https://www.mostoles.es/",
+   "confianza": "baja"
+  },
+  {
+   "id": "laspalmas",
+   "nombre": "Las Palmas de Gran Canaria",
+   "provincia": "Las Palmas",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Prevista primero en Las Alcaravaneras. Falta aprobar la ordenanza.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [],
+   "web": "https://www.laspalmasgc.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "santacruz",
+   "nombre": "Santa Cruz de Tenerife",
+   "provincia": "Santa Cruz de Tenerife",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "El centro y casi todo El Toscal. Aprobada; las restricciones empiezan en 2029.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Los empadronados podrán entrar con cualquier coche inscribiéndose en el Registro Municipal de Vehículos."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa.",
+   "proximos": [
+    "2029: no podrán entrar los coches sin etiqueta, salvo excepciones (lunes a sábado, 7:00 a 20:00)."
+   ],
+   "web": "https://www.santacruzdetenerife.es/",
+   "confianza": "media"
+  },
+  {
+   "id": "ourense",
+   "nombre": "Ourense",
+   "provincia": "Ourense",
+   "estado": "sancionando",
+   "multasDesde": "2026-07-01",
+   "zona": "Zonas peatonales del centro (ver mapa). Acceso solo para vehículos autorizados.",
+   "horario": {
+    "dias": "todos",
+    "desde": "00:00",
+    "hasta": "24:00"
+   },
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "cero": "Zona peatonal: solo vehículos autorizados, sea cual sea la etiqueta.",
+    "eco": "Zona peatonal: solo vehículos autorizados, sea cual sea la etiqueta.",
+    "c": "Zona peatonal: solo vehículos autorizados, sea cual sea la etiqueta.",
+    "b": "Zona peatonal: solo vehículos autorizados, sea cual sea la etiqueta.",
+    "none": "Zona peatonal: solo vehículos autorizados, sea cual sea la etiqueta."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Residentes y autorizados de la zona."
+   },
+   "excepciones": [
+    "Vehículos autorizados (residentes, garajes, carga y descarga, servicios)"
+   ],
+   "multa": "200 € (multas desde el 1/7/2026).",
+   "proximos": [],
+   "web": "https://ourense.gal/",
+   "confianza": "baja"
+  },
+  {
+   "id": "salamanca",
+   "nombre": "Salamanca",
+   "provincia": "Salamanca",
+   "estado": "preparacion",
+   "multasDesde": null,
+   "zona": "Zona Monumental y ZBE 2. Libre circulación sea cual sea la etiqueta hasta 2029.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "si"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "No aplica todavía."
+   },
+   "excepciones": [],
+   "multa": "Hoy no se multa por etiqueta.",
+   "proximos": [
+    "2029: restricciones a coches sin etiqueta.",
+    "2039: solo ECO y CERO."
+   ],
+   "web": "https://www.aytosalamanca.es/w/zona-de-bajas-emisiones",
+   "confianza": "baja"
+  },
+  {
+   "id": "burgos",
+   "nombre": "Burgos",
+   "provincia": "Burgos",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Zona Cero (casco histórico): acceso limitado a residentes y autorizados. Las zonas Básica y Ampliada solo se activan con alta contaminación.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {
+    "cero": "El casco histórico es de acceso restringido a residentes y autorizados.",
+    "eco": "El casco histórico es de acceso restringido a residentes y autorizados.",
+    "c": "El casco histórico es de acceso restringido a residentes y autorizados.",
+    "b": "El casco histórico es de acceso restringido a residentes y autorizados.",
+    "none": "El casco histórico es de acceso restringido a residentes y autorizados."
+   },
+   "residentes": {
+    "tipo": "dentro_zona",
+    "texto": "Residentes de la Zona Cero y autorizados."
+   },
+   "excepciones": [
+    "Hoteles, emergencias y movilidad reducida"
+   ],
+   "multa": "Consulta el Ayuntamiento.",
+   "proximos": [],
+   "web": "https://www.aytoburgos.es/",
+   "confianza": "baja"
+  },
+  {
+   "id": "lleida",
+   "nombre": "Lleida",
+   "provincia": "Lleida",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Ordenanza aprobada (ver mapa). Datos de sanciones sin confirmar.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta el Ayuntamiento."
+   },
+   "excepciones": [],
+   "multa": "Consulta el Ayuntamiento.",
+   "proximos": [],
+   "web": "https://www.paeria.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "girona",
+   "nombre": "Girona",
+   "provincia": "Girona",
+   "estado": "informativa",
+   "multasDesde": null,
+   "zona": "Ordenanza aprobada (ver mapa). Datos de sanciones sin confirmar.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta el Ayuntamiento."
+   },
+   "excepciones": [],
+   "multa": "Consulta el Ayuntamiento.",
+   "proximos": [],
+   "web": "https://www.girona.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "reus",
+   "nombre": "Reus",
+   "provincia": "Tarragona",
+   "estado": "revision",
+   "multasDesde": null,
+   "zona": "Zona del centro (ver mapa). Las sanciones estaban previstas desde diciembre de 2025.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "si",
+    "eco": "si",
+    "c": "si",
+    "b": "si",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "ninguno",
+    "texto": "Consulta el Ayuntamiento."
+   },
+   "excepciones": [],
+   "multa": "Consulta el Ayuntamiento.",
+   "proximos": [],
+   "web": "https://www.reus.cat/",
+   "confianza": "baja"
+  },
+  {
+   "id": "almeria",
+   "nombre": "Almería",
+   "provincia": "Almería",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "alcaladehenares",
+   "nombre": "Alcalá de Henares",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "fuenlabrada",
+   "nombre": "Fuenlabrada",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "leganes",
+   "nombre": "Leganés",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "getafe",
+   "nombre": "Getafe",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "albacete",
+   "nombre": "Albacete",
+   "provincia": "Albacete",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "santander",
+   "nombre": "Santander",
+   "provincia": "Cantabria",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "castellodelaplana",
+   "nombre": "Castelló de la Plana",
+   "provincia": "Castellón",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "alcorcon",
+   "nombre": "Alcorcón",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sancristobaldelalaguna",
+   "nombre": "San Cristóbal de La Laguna",
+   "provincia": "Santa Cruz de Tenerife",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "logrono",
+   "nombre": "Logroño",
+   "provincia": "La Rioja",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "badajoz",
+   "nombre": "Badajoz",
+   "provincia": "Badajoz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "huelva",
+   "nombre": "Huelva",
+   "provincia": "Huelva",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "marbella",
+   "nombre": "Marbella",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "tarragona",
+   "nombre": "Tarragona",
+   "provincia": "Tarragona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "doshermanas",
+   "nombre": "Dos Hermanas",
+   "provincia": "Sevilla",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "torrejondeardoz",
+   "nombre": "Torrejón de Ardoz",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "parla",
+   "nombre": "Parla",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "mataro",
+   "nombre": "Mataró",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "leon",
+   "nombre": "León",
+   "provincia": "León",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "algeciras",
+   "nombre": "Algeciras",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "santacolomadegramenet",
+   "nombre": "Santa Coloma de Gramenet",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "alcobendas",
+   "nombre": "Alcobendas",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "cadiz",
+   "nombre": "Cádiz",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "jaen",
+   "nombre": "Jaén",
+   "provincia": "Jaén",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "telde",
+   "nombre": "Telde",
+   "provincia": "Las Palmas",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "barakaldo",
+   "nombre": "Barakaldo",
+   "provincia": "Bizkaia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "lugo",
+   "nombre": "Lugo",
+   "provincia": "Lugo",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "santiagodecompostela",
+   "nombre": "Santiago de Compostela",
+   "provincia": "A Coruña",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "roquetasdemar",
+   "nombre": "Roquetas de Mar",
+   "provincia": "Almería",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "caceres",
+   "nombre": "Cáceres",
+   "provincia": "Cáceres",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "lasrozasdemadrid",
+   "nombre": "Las Rozas de Madrid",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sanfernando",
+   "nombre": "San Fernando",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "lorca",
+   "nombre": "Lorca",
+   "provincia": "Murcia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sansebastiandelosreyes",
+   "nombre": "San Sebastián de los Reyes",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "cornelladellobregat",
+   "nombre": "Cornellà de Llobregat",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "elpuertodesantamaria",
+   "nombre": "El Puerto de Santa María",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "rivasvaciamadrid",
+   "nombre": "Rivas-Vaciamadrid",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "melilla",
+   "nombre": "Melilla",
+   "provincia": "Melilla",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "pozuelodealarcon",
+   "nombre": "Pozuelo de Alarcón",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "guadalajara",
+   "nombre": "Guadalajara",
+   "provincia": "Guadalajara",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "toledo",
+   "nombre": "Toledo",
+   "provincia": "Toledo",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "ceuta",
+   "nombre": "Ceuta",
+   "provincia": "Ceuta",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "chiclanadelafrontera",
+   "nombre": "Chiclana de la Frontera",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "elejido",
+   "nombre": "El Ejido",
+   "provincia": "Almería",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "talavera",
+   "nombre": "Talavera de la Reina",
+   "provincia": "Toledo",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "torrevieja",
+   "nombre": "Torrevieja",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "pontevedra",
+   "nombre": "Pontevedra",
+   "provincia": "Pontevedra",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "mijas",
+   "nombre": "Mijas",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "torrent",
+   "nombre": "Torrent",
+   "provincia": "Valencia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "coslada",
+   "nombre": "Coslada",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "velezmalaga",
+   "nombre": "Vélez-Málaga",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "arona",
+   "nombre": "Arona",
+   "provincia": "Santa Cruz de Tenerife",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "fuengirola",
+   "nombre": "Fuengirola",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "palencia",
+   "nombre": "Palencia",
+   "provincia": "Palencia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "aviles",
+   "nombre": "Avilés",
+   "provincia": "Asturias",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "getxo",
+   "nombre": "Getxo",
+   "provincia": "Bizkaia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "manresa",
+   "nombre": "Manresa",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "rubi",
+   "nombre": "Rubí",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "orihuela",
+   "nombre": "Orihuela",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "valdemoro",
+   "nombre": "Valdemoro",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "alcaladeguadaira",
+   "nombre": "Alcalá de Guadaíra",
+   "provincia": "Sevilla",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "ciudadreal",
+   "nombre": "Ciudad Real",
+   "provincia": "Ciudad Real",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "gandia",
+   "nombre": "Gandia",
+   "provincia": "Valencia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "santaluciadetirajana",
+   "nombre": "Santa Lucía de Tirajana",
+   "provincia": "Las Palmas",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "molinadesegura",
+   "nombre": "Molina de Segura",
+   "provincia": "Murcia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "majadahonda",
+   "nombre": "Majadahonda",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "paterna",
+   "nombre": "Paterna",
+   "provincia": "Valencia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "benidorm",
+   "nombre": "Benidorm",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sanlucardebarrameda",
+   "nombre": "Sanlúcar de Barrameda",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "torremolinos",
+   "nombre": "Torremolinos",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "estepona",
+   "nombre": "Estepona",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "benalmadena",
+   "nombre": "Benalmádena",
+   "provincia": "Málaga",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "vilanova",
+   "nombre": "Vilanova i la Geltrú",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "castelldefels",
+   "nombre": "Castelldefels",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sagunto",
+   "nombre": "Sagunto",
+   "provincia": "Valencia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "ferrol",
+   "nombre": "Ferrol",
+   "provincia": "A Coruña",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "ponferrada",
+   "nombre": "Ponferrada",
+   "provincia": "León",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "colladovillalba",
+   "nombre": "Collado Villalba",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "lalineadelaconcepcion",
+   "nombre": "La Línea de la Concepción",
+   "provincia": "Cádiz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "arrecife",
+   "nombre": "Arrecife",
+   "provincia": "Las Palmas",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "irun",
+   "nombre": "Irun",
+   "provincia": "Gipuzkoa",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "zamora",
+   "nombre": "Zamora",
+   "provincia": "Zamora",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "granollers",
+   "nombre": "Granollers",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "aranjuez",
+   "nombre": "Aranjuez",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "merida",
+   "nombre": "Mérida",
+   "provincia": "Badajoz",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "alcoy",
+   "nombre": "Alcoy",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sanvicentedelraspeig",
+   "nombre": "San Vicente del Raspeig",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "motril",
+   "nombre": "Motril",
+   "provincia": "Granada",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "avila",
+   "nombre": "Ávila",
+   "provincia": "Ávila",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "linares",
+   "nombre": "Linares",
+   "provincia": "Jaén",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "cerdanyola",
+   "nombre": "Cerdanyola del Vallès",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "argandadelrey",
+   "nombre": "Arganda del Rey",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "cuenca",
+   "nombre": "Cuenca",
+   "provincia": "Cuenca",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "boadilladelmonte",
+   "nombre": "Boadilla del Monte",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "sanbartolomedetirajana",
+   "nombre": "San Bartolomé de Tirajana",
+   "provincia": "Las Palmas",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "huesca",
+   "nombre": "Huesca",
+   "provincia": "Huesca",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "elda",
+   "nombre": "Elda",
+   "provincia": "Alicante",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "pinto",
+   "nombre": "Pinto",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "segovia",
+   "nombre": "Segovia",
+   "provincia": "Segovia",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "siero",
+   "nombre": "Siero",
+   "provincia": "Asturias",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "torrelavega",
+   "nombre": "Torrelavega",
+   "provincia": "Cantabria",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "molletdelvalles",
+   "nombre": "Mollet del Vallès",
+   "provincia": "Barcelona",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "vilareal",
+   "nombre": "Vila-real",
+   "provincia": "Castellón",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "colmenarviejo",
+   "nombre": "Colmenar Viejo",
+   "provincia": "Madrid",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "utrera",
+   "nombre": "Utrera",
+   "provincia": "Sevilla",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "calvia",
+   "nombre": "Calvià",
+   "provincia": "Illes Balears",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  },
+  {
+   "id": "granadilladeabona",
+   "nombre": "Granadilla de Abona",
+   "provincia": "Santa Cruz de Tenerife",
+   "estado": "pendiente",
+   "multasDesde": null,
+   "zona": "Todavía no hemos verificado si la ZBE está en vigor ni su perímetro.",
+   "horario": null,
+   "etiquetas": {
+    "cero": "cond",
+    "eco": "cond",
+    "c": "cond",
+    "b": "cond",
+    "none": "cond"
+   },
+   "notasEtiquetas": {},
+   "residentes": {
+    "tipo": "desconocido",
+    "texto": "Pendiente de verificar."
+   },
+   "excepciones": [],
+   "multa": "Pendiente de verificar.",
+   "proximos": [],
+   "web": "",
+   "confianza": "pendiente"
+  }
+ ]
+}
