@@ -1,6 +1,5 @@
 {
- "version": 1,
- "version": 2026120901,
+ "version": 2026120902,
  "actualizado": "2026-12-09",
  "multaGeneral": "200 € (100 € con pronto pago en 20 días). Infracción grave, no quita puntos.",
  "ciudades": [
@@ -197,25 +196,7 @@
     "1/1/2030: solo podrán entrar CERO, ECO, C y exentos."
    ],
    "web": "https://www.bilbao.eus/zbe/",
-   "confianza": "alta",
-   "zonaAprox": [
-    [
-     43.27,
-     -2.945
-    ],
-    [
-     43.268,
-     -2.925
-    ],
-    [
-     43.258,
-     -2.923
-    ],
-    [
-     43.26,
-     -2.945
-    ]
-   ]
+   "confianza": "alta"
   },
   {
    "id": "palma",
@@ -257,25 +238,7 @@
     "2030: solo ECO y CERO."
    ],
    "web": "https://www.mobipalma.mobi/",
-   "confianza": "alta",
-   "zonaAprox": [
-    [
-     39.576,
-     2.644
-    ],
-    [
-     39.576,
-     2.658
-    ],
-    [
-     39.566,
-     2.656
-    ],
-    [
-     39.566,
-     2.642
-    ]
-   ]
+   "confianza": "alta"
   },
   {
    "id": "donostia",
@@ -311,25 +274,7 @@
     "2028 (segunda fase): la etiqueta B deja de poder entrar."
    ],
    "web": "https://www.donostia.eus/",
-   "confianza": "media",
-   "zonaAprox": [
-    [
-     43.325,
-     -1.99
-    ],
-    [
-     43.326,
-     -1.98
-    ],
-    [
-     43.317,
-     -1.978
-    ],
-    [
-     43.315,
-     -1.989
-    ]
-   ]
+   "confianza": "media"
   },
   {
    "id": "vitoria",
@@ -367,25 +312,7 @@
     "1/1/2030: la etiqueta B tampoco podrá entrar."
    ],
    "web": "https://www.vitoria-gasteiz.org/",
-   "confianza": "media",
-   "zonaAprox": [
-    [
-     42.851,
-     -2.675
-    ],
-    [
-     42.85,
-     -2.668
-    ],
-    [
-     42.844,
-     -2.669
-    ],
-    [
-     42.845,
-     -2.676
-    ]
-   ]
+   "confianza": "media"
   },
   {
    "id": "pamplona",
@@ -419,25 +346,7 @@
    "multa": "200 € (100 € con pronto pago). No quita puntos.",
    "proximos": [],
    "web": "https://sedeelectronica.pamplona.es/",
-   "confianza": "media",
-   "zonaAprox": [
-    [
-     42.82,
-     -1.648
-    ],
-    [
-     42.82,
-     -1.64
-    ],
-    [
-     42.814,
-     -1.64
-    ],
-    [
-     42.815,
-     -1.648
-    ]
-   ]
+   "confianza": "media"
   },
   {
    "id": "oviedo",
@@ -471,25 +380,7 @@
     "1/1/2028: la restricción a coches sin etiqueta se amplía al anillo exterior (entre Ronda Sur y Ronda Norte)."
    ],
    "web": "https://www.oviedo.es/zbe",
-   "confianza": "media",
-   "zonaAprox": [
-    [
-     43.365,
-     -5.852
-    ],
-    [
-     43.365,
-     -5.84
-    ],
-    [
-     43.358,
-     -5.84
-    ],
-    [
-     43.359,
-     -5.852
-    ]
-   ]
+   "confianza": "media"
   },
   {
    "id": "granada",
@@ -558,25 +449,7 @@
     "Hay ampliaciones en estudio, sin fecha."
    ],
    "web": "https://www.coruna.gal/mobilidade",
-   "confianza": "baja",
-   "zonaAprox": [
-    [
-     43.372,
-     -8.398
-    ],
-    [
-     43.372,
-     -8.39
-    ],
-    [
-     43.366,
-     -8.391
-    ],
-    [
-     43.367,
-     -8.399
-    ]
-   ]
+   "confianza": "baja"
   },
   {
    "id": "cordoba",
