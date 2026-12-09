@@ -1,5 +1,5 @@
 {
- "version": 2026120903,
+ "version": 2026120904,
  "actualizado": "2026-12-09",
  "multaGeneral": "200 € (100 € con pronto pago en 20 días). Infracción grave, no quita puntos.",
  "ciudades": [
@@ -41,7 +41,7 @@
    "proximos": [
     "Si se superan los límites de NO2, acaba el permiso temporal de los domiciliados sin etiqueta (6 meses después de publicarse en el BOCM)."
    ],
-   "web": "https://www.madrid.es/portales/munimadrid/es/Inicio/Movilidad-y-transportes/",
+   "web": "https://madrid.es/go/zbe",
    "confianza": "alta"
   },
   {
